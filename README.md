@@ -13,7 +13,7 @@ Run Todo and Research Workspace on your own machine. Start with the independent 
 
 [Install](#install-and-run) · [Model access](#verify-model-access) · [Recovery](#journal-recovery) · [See the workflow](https://github.com/aasp-project/aasp/blob/main/docs/tour.md)
 
-> [Preview files](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · When available, choose `AASP-Public-Preview-0.1.0.zip` under release assets. Verify its SHA-256 before extracting. GitHub’s automatic source ZIP omits the assembled kit.
+> [Preview files](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · Choose `AASP-Public-Preview-0.1.0.zip` under release assets. Verify its SHA-256 before extracting. GitHub’s automatic source ZIP omits the assembled kit.
 
 On first launch, open Todo from **Applications**. The library lists the running apps and their workspaces. In the default offline setup, the model is off.
 
@@ -82,3 +82,8 @@ Stop writes, preserve the profile and run `kit_command status`. Check the saved 
 [Operations manual](OPERATIONS.md) · Accounts, workspaces, model access, Pi, storage and recovery. [Distribution](DISTRIBUTION.md)
 
 ---
+
+
+Code · [MIT](https://github.com/aasp-project/aasp/blob/main/LICENSES/MIT.txt)　Documentation · [CC BY 4.0](https://github.com/aasp-project/aasp/blob/main/LICENSES/CC-BY-4.0.txt)
+
+Related SDK · [@aasp/application](https://www.npmjs.com/package/@aasp/application)

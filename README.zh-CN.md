@@ -13,7 +13,7 @@
 
 [安装](#安装与启动) · [模型授权](#核对模型授权) · [回执与恢复](#回执与安装检查) · [查看演示](https://github.com/aasp-project/aasp/blob/main/docs/tour.zh-CN.md)
 
-> [预览文件](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · 发布后请从发行附件选择 `AASP-Public-Preview-0.1.0.zip`，核验 SHA-256 后解压。GitHub 自动生成的源码 ZIP 不含完整交付工具。
+> [预览文件](https://github.com/aasp-project/aasp/releases/tag/preview-0.1.0) · 请从发行附件选择 `AASP-Public-Preview-0.1.0.zip`，核验 SHA-256 后解压。GitHub 自动生成的源码 ZIP 不含完整交付工具。
 
 首次启动时，在应用中心打开 Todo。应用库显示运行中的应用及其工作区，默认离线配置下模型未启用。
 
@@ -74,3 +74,8 @@ kit_command serve --port 34930
 [运维手册](OPERATIONS.zh-CN.md) · 账号、工作区、模型授权、Pi、存储和恢复。[分发说明](DISTRIBUTION.md)
 
 ---
+
+
+代码 · [MIT](https://github.com/aasp-project/aasp/blob/main/LICENSES/MIT.txt)　文档 · [CC BY 4.0](https://github.com/aasp-project/aasp/blob/main/LICENSES/CC-BY-4.0.txt)
+
+相关 SDK · [@aasp/application](https://www.npmjs.com/package/@aasp/application)
